@@ -1,743 +1,142 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Projects -->
 
-    <title>Danial Zahabioun | Data Analyst</title>
+<section id="projects">
 
-    <meta name="description" content="Danial Zahabioun's professional portfolio showcasing projects in data analytics, machine learning, econometrics and business intelligence.">
+    <h2 class="section-title">Featured Projects</h2>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <p class="section-description">
+        Selected analytical projects demonstrating my
+        technical skills and problem-solving capabilities.
+    </p>
 
-        html {
-            scroll-behavior: smooth;
-        }
+    <div class="projects">
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #0b1120;
-            color: #e2e8f0;
-            line-height: 1.7;
-        }
+        <!-- Project 1: Heart Disease Prediction -->
 
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
+        <div class="project-card">
 
-        .container {
-            width: 90%;
-            max-width: 1080px;
-            margin: auto;
-        }
+            <h3>Heart Disease Prediction & Model Interpretability</h3>
 
-        /* Navigation */
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 25px 0;
-            border-bottom: 1px solid #263247;
-        }
-
-        .logo {
-            font-size: 22px;
-            font-weight: bold;
-            color: #38bdf8;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 25px;
-            font-size: 14px;
-            color: #cbd5e1;
-        }
-
-        .nav-links a:hover {
-            color: #38bdf8;
-        }
-
-        /* Hero */
-
-        .hero {
-            padding: 110px 0 95px;
-        }
-
-        .hero-label {
-            color: #38bdf8;
-            font-size: 13px;
-            font-weight: bold;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        h1 {
-            font-size: clamp(40px, 6vw, 64px);
-            line-height: 1.2;
-            margin: 22px 0;
-            color: #f8fafc;
-        }
-
-        .hero h2 {
-            font-size: 21px;
-            font-weight: normal;
-            color: #94a3b8;
-            margin-bottom: 22px;
-        }
-
-        .hero p {
-            max-width: 720px;
-            color: #cbd5e1;
-            font-size: 16px;
-        }
-
-        .buttons {
-            display: flex;
-            gap: 14px;
-            margin-top: 32px;
-            flex-wrap: wrap;
-        }
-
-        .button {
-            padding: 12px 23px;
-            border-radius: 7px;
-            background: #0284c7;
-            color: white;
-            font-weight: bold;
-            font-size: 14px;
-            transition: 0.2s;
-        }
-
-        .button:hover {
-            background: #0369a1;
-        }
-
-        .button.secondary {
-            background: transparent;
-            border: 1px solid #475569;
-        }
-
-        .button.secondary:hover {
-            border-color: #38bdf8;
-            color: #38bdf8;
-        }
-
-        /* Sections */
-
-        section {
-            padding: 65px 0;
-            border-top: 1px solid #263247;
-            scroll-margin-top: 20px;
-        }
-
-        .section-title {
-            font-size: 28px;
-            color: #f8fafc;
-            margin-bottom: 28px;
-        }
-
-        .section-description {
-            color: #94a3b8;
-            margin-top: -17px;
-            margin-bottom: 27px;
-        }
-
-        /* About */
-
-        .about-text {
-            max-width: 850px;
-            color: #cbd5e1;
-            margin-bottom: 15px;
-        }
-
-        /* Skills */
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(
-                auto-fit,
-                minmax(230px, 1fr)
-            );
-            gap: 18px;
-        }
-
-        .skill-card {
-            background: #151f32;
-            border: 1px solid #273449;
-            border-radius: 10px;
-            padding: 24px;
-        }
-
-        .skill-card h3 {
-            color: #38bdf8;
-            font-size: 17px;
-            margin-bottom: 12px;
-        }
-
-        .skill-card p {
-            color: #cbd5e1;
-            font-size: 14px;
-        }
-
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 16px;
-        }
-
-        .tag {
-            background: #1e3a52;
-            color: #7dd3fc;
-            padding: 5px 11px;
-            border-radius: 5px;
-            font-size: 12px;
-        }
-
-        /* Projects */
-
-        .projects {
-            display: grid;
-            gap: 22px;
-        }
-
-        .project-card {
-            background: #151f32;
-            border: 1px solid #273449;
-            border-radius: 10px;
-            padding: 28px;
-            transition: 0.2s;
-        }
-
-        .project-card:hover {
-            border-color: #0284c7;
-            transform: translateY(-3px);
-        }
-
-        .project-card h3 {
-            color: #f8fafc;
-            font-size: 20px;
-            margin-bottom: 10px;
-        }
-
-        .project-card p {
-            color: #cbd5e1;
-            font-size: 14px;
-            margin-top: 12px;
-        }
-
-        .project-card ul {
-            margin: 16px 0 0 20px;
-            color: #cbd5e1;
-            font-size: 14px;
-        }
-
-        .project-card li {
-            margin-bottom: 9px;
-        }
-
-        .project-status {
-            display: inline-block;
-            margin-top: 20px;
-            color: #94a3b8;
-            font-size: 13px;
-        }
-
-        /* Education */
-
-        .education-card {
-            background: #151f32;
-            border: 1px solid #273449;
-            border-radius: 10px;
-            padding: 25px;
-        }
-
-        .education-card h3 {
-            color: #f8fafc;
-            font-size: 18px;
-        }
-
-        .education-card p {
-            color: #94a3b8;
-            margin-top: 7px;
-        }
-
-        /* Contact */
-
-        .contact-text {
-            color: #cbd5e1;
-            margin-bottom: 14px;
-        }
-
-        .contact-link {
-            color: #38bdf8;
-        }
-
-        .contact-link:hover {
-            text-decoration: underline;
-        }
-
-        /* Footer */
-
-        footer {
-            text-align: center;
-            padding: 30px 0;
-            border-top: 1px solid #263247;
-            color: #64748b;
-            font-size: 13px;
-        }
-
-        /* Mobile */
-
-        @media (max-width: 650px) {
-            .nav-links {
-                gap: 12px;
-                font-size: 12px;
-            }
-
-            .hero {
-                padding: 75px 0;
-            }
-
-            .hero h2 {
-                font-size: 18px;
-            }
-
-            .section-title {
-                font-size: 24px;
-            }
-
-            .project-card {
-                padding: 21px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-<div class="container">
-
-    <!-- Navigation -->
-
-    <nav>
-        <div class="logo">DZ.</div>
-
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
-
-
-    <!-- Hero -->
-
-    <header class="hero">
-
-        <div class="hero-label">
-            Data Analytics Portfolio
-        </div>
-
-        <h1>Danial Zahabioun</h1>
-
-        <h2>
-            Data Analyst | Machine Learning | Business Intelligence
-        </h2>
-
-        <p>
-            Industrial Engineering M.Sc. candidate at Sharif University
-            of Technology, specializing in Systems Modeling and Data Analysis.
-            Focused on statistical modeling, predictive analytics,
-            machine learning and transforming data into actionable insights.
-        </p>
-
-        <div class="buttons">
-
-            <a href="#projects" class="button">
-                Explore Projects
-            </a>
-
-            <a href="https://github.com/Danial-Zahabioun"
-               class="button secondary"
-               target="_blank"
-               rel="noopener">
-                GitHub Profile
-            </a>
-
-            <a href="https://www.linkedin.com/in/danial-zahabioun"
-               class="button secondary"
-               target="_blank"
-               rel="noopener">
-                LinkedIn
-            </a>
-
-        </div>
-
-    </header>
-
-
-    <!-- About -->
-
-    <section id="about">
-
-        <h2 class="section-title">About Me</h2>
-
-        <p class="about-text">
-            I am an Industrial Engineering master's student specializing
-            in Systems Modeling and Data Analysis at Sharif University
-            of Technology.
-        </p>
-
-        <p class="about-text">
-            My background combines statistical modeling, econometrics
-            and machine learning. I have worked on predictive classification,
-            model interpretation, ensemble learning and survey-based
-            econometric analysis.
-        </p>
-
-        <p class="about-text">
-            My professional interests include data analytics,
-            business intelligence, predictive modeling and
-            data-driven decision making.
-        </p>
-
-    </section>
-
-
-    <!-- Skills -->
-
-    <section id="skills">
-
-        <h2 class="section-title">Technical Skills</h2>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-
-                <h3>Data Analytics & BI</h3>
-
-                <p>
-                    SQL querying, relational databases,
-                    data aggregation, dashboard development
-                    and data visualization.
-                </p>
-
-                <div class="tags">
-                    <span class="tag">SQL</span>
-                    <span class="tag">CTE</span>
-                    <span class="tag">Window Functions</span>
-                    <span class="tag">Aggregation</span>
-                    <span class="tag">Power BI</span>
-                </div>
-
+            <div class="tags">
+                <span class="tag">R</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">XGBoost</span>
+                <span class="tag">Random Forest</span>
+                <span class="tag">SHAP</span>
+                <span class="tag">Weighted Ensemble</span>
             </div>
-
-
-            <div class="skill-card">
-
-                <h3>Machine Learning</h3>
-
-                <p>
-                    Predictive classification, model evaluation,
-                    feature engineering, ensemble learning
-                    and model interpretability.
-                </p>
-
-                <div class="tags">
-                    <span class="tag">R</span>
-                    <span class="tag">Decision Tree</span>
-                    <span class="tag">Random Forest</span>
-                    <span class="tag">XGBoost</span>
-                    <span class="tag">KNN</span>
-                    <span class="tag">SHAP</span>
-                    <span class="tag">Cross Validation</span>
-                </div>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>Econometrics & Regression</h3>
-
-                <p>
-                    Linear and nonlinear regression,
-                    discrete choice modeling and
-                    econometric analysis.
-                </p>
-
-                <div class="tags">
-                    <span class="tag">Logistic Regression</span>
-                    <span class="tag">Multinomial Logit</span>
-                    <span class="tag">Nested Logit</span>
-                    <span class="tag">AIC</span>
-                    <span class="tag">R</span>
-                    <span class="tag">Python</span>
-                </div>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>Simulation & Operations</h3>
-
-                <p>
-                    Queueing theory, operational systems
-                    and discrete-event simulation.
-                </p>
-
-                <div class="tags">
-                    <span class="tag">Arena Simulator</span>
-                    <span class="tag">Excel</span>
-                    <span class="tag">Queueing Theory</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Projects -->
-
-    <section id="projects">
-
-        <h2 class="section-title">Selected Projects</h2>
-
-        <p class="section-description">
-            Academic and analytical projects demonstrating
-            my technical and problem-solving skills.
-        </p>
-
-        <div class="projects">
-
-
-            <!-- Project 1 -->
-
-            <div class="project-card">
-
-                <h3>
-                    Predictive Modeling & Model Interpretability
-                </h3>
-
-                <div class="tags">
-                    <span class="tag">R</span>
-                    <span class="tag">XGBoost</span>
-                    <span class="tag">Random Forest</span>
-                    <span class="tag">SHAP</span>
-                    <span class="tag">Cross Validation</span>
-                </div>
-
-                <ul>
-
-                    <li>
-                        Developed an end-to-end classification workflow,
-                        including systematic preprocessing and
-                        exploratory data analysis.
-                    </li>
-
-                    <li>
-                        Compared five algorithms:
-                        Logistic Regression, Decision Tree,
-                        Random Forest, KNN and XGBoost.
-                    </li>
-
-                    <li>
-                        Applied hyperparameter tuning and cross-validation,
-                        evaluating models using Accuracy, ROC and Sensitivity.
-                    </li>
-
-                    <li>
-                        Developed a weighted ensemble combining
-                        Random Forest, XGBoost and Logistic Regression.
-                    </li>
-
-                    <li>
-                        Used SHAP to interpret feature importance,
-                        effect directions and individual predictions.
-                    </li>
-
-                </ul>
-
-                <span class="project-status">
-                    Project repository will be added soon.
-                </span>
-
-            </div>
-
-
-            <!-- Project 2 -->
-
-            <div class="project-card">
-
-                <h3>
-                    Econometric Modeling & Survey Data Analysis
-                </h3>
-
-                <div class="tags">
-                    <span class="tag">R</span>
-                    <span class="tag">Logistic Regression</span>
-                    <span class="tag">Multinomial Logit</span>
-                    <span class="tag">AIC</span>
-                </div>
-
-                <ul>
-
-                    <li>
-                        Investigated the relationships between household
-                        economic resources, housing quality, remote work
-                        productivity and willingness to continue remote work.
-                    </li>
-
-                    <li>
-                        Analyzed survey data covering more than
-                        7,600 respondents and 482 variables.
-                    </li>
-
-                    <li>
-                        Fitted and compared four discrete choice
-                        regression models using AIC.
-                    </li>
-
-                    <li>
-                        Identified pre-pandemic remote work experience
-                        as the strongest predictor of willingness to
-                        continue remote work, with an odds ratio of
-                        approximately 15.8.
-                    </li>
-
-                    <li>
-                        Evaluated methodological limitations,
-                        including missing-data exclusion
-                        and cross-sectional data.
-                    </li>
-
-                </ul>
-
-                <span class="project-status">
-                    Project repository will be added soon.
-                </span>
-
-            </div>
-
-
-            <!-- Project 3 -->
-
-            <div class="project-card">
-
-                <h3>
-                    Queueing Systems & Transportation Simulation
-                </h3>
-
-                <div class="tags">
-                    <span class="tag">Arena Simulator</span>
-                    <span class="tag">Excel</span>
-                    <span class="tag">Queueing Theory</span>
-                </div>
-
-                <ul>
-
-                    <li>
-                        Designed and simulated queueing,
-                        inventory and transportation systems.
-                    </li>
-
-                    <li>
-                        Applied discrete-event simulation
-                        using Arena Simulator and Excel.
-                    </li>
-
-                </ul>
-
-                <span class="project-status">
-                    Project repository will be added soon.
-                </span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Education -->
-
-    <section id="education">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="education-card">
-
-            <h3>Sharif University of Technology</h3>
 
             <p>
-                M.Sc. in Industrial Engineering
+                A predictive modeling project using the Cleveland
+                Heart Disease dataset to compare machine learning
+                algorithms and interpret their predictions.
             </p>
 
-            <p>
-                Specialization: Systems Modeling and Data Analysis
-            </p>
+            <ul>
+                <li>
+                    Processed and analyzed 303 patient records,
+                    including missing-value imputation and
+                    outlier treatment.
+                </li>
+
+                <li>
+                    Developed and compared six modeling approaches:
+                    Logistic Regression, KNN, Decision Tree,
+                    Random Forest, XGBoost and Weighted Ensemble.
+                </li>
+
+                <li>
+                    Applied stratified train/test splitting
+                    and 5-fold cross-validation.
+                </li>
+
+                <li>
+                    Achieved a ROC-AUC of 0.95 with multiple
+                    standalone models on the test set.
+                </li>
+
+                <li>
+                    Used SHAP to explain feature importance
+                    and individual model predictions.
+                </li>
+            </ul>
+
+            <div class="buttons">
+                <a href="https://github.com/Danial-Zahabioun/Heart-Disease-Prediction"
+                   class="button"
+                   target="_blank"
+                   rel="noopener">
+                    View Project →
+                </a>
+            </div>
 
         </div>
 
-    </section>
 
+        <!-- Project 2: Parch & Posey -->
 
-    <!-- Contact -->
+        <div class="project-card">
 
-    <section id="contact">
+            <h3>Parch & Posey – Sales Analytics Dashboard</h3>
 
-        <h2 class="section-title">Contact</h2>
+            <div class="tags">
+                <span class="tag">Power BI</span>
+                <span class="tag">SQL</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">DAX</span>
+                <span class="tag">Power Query</span>
+                <span class="tag">Business Intelligence</span>
+            </div>
 
-        <p class="contact-text">
-            Email:
-            <a class="contact-link"
-               href="mailto:Danialzahabioun@gmail.com">
-                Danialzahabioun@gmail.com
-            </a>
-        </p>
+            <p>
+                A five-page interactive business intelligence
+                dashboard analyzing sales performance, customer
+                behavior, product performance, sales representatives,
+                regional performance and web marketing activity.
+            </p>
 
-        <p class="contact-text">
-            GitHub:
-            <a class="contact-link"
-               href="https://github.com/Danial-Zahabioun"
-               target="_blank"
-               rel="noopener">
-                github.com/Danial-Zahabioun
-            </a>
-        </p>
+            <ul>
+                <li>
+                    Analyzed sales data from 2014 to 2016,
+                    covering $22.7M in revenue and 6,788 orders.
+                </li>
 
-        <p class="contact-text">
-            LinkedIn:
-            <a class="contact-link"
-               href="https://www.linkedin.com/in/danial-zahabioun"
-               target="_blank"
-               rel="noopener">
-                linkedin.com/in/danial-zahabioun
-            </a>
-        </p>
+                <li>
+                    Developed an executive overview with
+                    revenue KPIs, performance comparisons
+                    and sales trends.
+                </li>
 
-    </section>
+                <li>
+                    Performed customer and product analytics,
+                    including revenue concentration,
+                    retention and at-risk customer analysis.
+                </li>
 
+                <li>
+                    Analyzed sales representative performance,
+                    regional patterns and web marketing channels.
+                </li>
 
-    <footer>
-        © 2026 Danial Zahabioun. All rights reserved.
-    </footer>
+                <li>
+                    Used SQL, PostgreSQL, Power Query and DAX
+                    to prepare data, develop analytical measures
+                    and build interactive visualizations.
+                </li>
+            </ul>
 
-</div>
+            <div class="buttons">
+                <a href="https://github.com/Danial-Zahabioun/parch-posey-powerbi"
+                   class="button"
+                   target="_blank"
+                   rel="noopener">
+                    View Project →
+                </a>
+            </div>
 
-</body>
-</html>
+        </div>
+
+    </div>
+
+</section>
